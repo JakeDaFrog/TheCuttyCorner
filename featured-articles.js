@@ -3,6 +3,12 @@
 // "Newest Update" section always shows featuredArticles[0].
 const featuredArticles = [
   {
+    title: "One Bike to Rule Them All",
+    link: "Articles/Article-15.html",
+    quote: "In 2023 I finished my first bikepacking \"race,\" and since then I've been drawn to more MTB-focused bikepacking trips. My local event, the Tour de Los Padres, is a perfect example of this.",
+    image: "images/Article-15-1.jpg"
+  },
+  {
     title: "Golden Trout Wilderness Flyfishing",
     link: "Articles/Article-14.html",
     quote: "After discussing a summer trip for the last 6 months or so, we settled on chasing some native trout via backpack. After we all finished our work on Thursday, Chad, Jeremy and I piled into Chad's Prius and set off towards the Eastern Sierra.",
