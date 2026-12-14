@@ -807,6 +807,11 @@ nav ul li a:hover {
   line-height: 1.2;
 }
 
+.articles-description h1 {
+  font: inherit;
+  margin: 0;
+}
+
 /* === Trips Page === */
 
 .trips-description {
