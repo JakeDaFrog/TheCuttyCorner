@@ -5,7 +5,7 @@ const featuredArticles = [
   {
     title: "One Bike to Rule Them All",
     link: "Articles/Article-15.html",
-    quote: "In 2023 I finished my first bikepacking \"race,\" and since then I've been drawn to more MTB-focused bikepacking trips. My local event, the Tour de Los Padres, is a perfect example of this.",
+    quote: "This bike is what I consider to be my perfect version of a \"1 bike quiver,\" and through a few changes over the years I believe it to be just about perfect.",
     image: "images/Article-15-1.jpg"
   },
   {
